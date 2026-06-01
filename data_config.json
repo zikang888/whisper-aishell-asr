@@ -1,0 +1,28 @@
+{
+  "dataset_name": "AISHELL-1",
+  "dataset_version": "v0.8",
+  "description": "AISHELL-1 is a Mandarin speech corpus containing 141,600 utterances from 400 speakers.",
+  "source_url": "http://www.aishelltech.com/aishell_1",
+  "download_instructions": [
+    "1. Visit http://www.aishelltech.com/aishell_1",
+    "2. Register and download the dataset",
+    "3. Extract all tar.gz files to data/wav/",
+    "4. Place aishell_transcript_v0.8.txt in data/transcript/"
+  ],
+  "directory_structure": {
+    "data": {
+      "transcript": ["aishell_transcript_v0.8.txt"],
+      "wav": ["S0002.tar.gz", "S0003.tar.gz", "..."]
+    }
+  },
+  "dataset_statistics": {
+    "total_utterances": 141600,
+    "total_speakers": 400,
+    "total_hours": 178,
+    "train_utterances": 113280,
+    "validation_utterances": 14160,
+    "test_utterances": 14160
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "citation": "Hui Bu, Jiayu Du, Xingyu Na, Bengu Wu, and Hao Zheng. AISHELL-1: An Open-Source Mandarin Speech Corpus and A Speech Recognition Baseline. 2017."
+}
