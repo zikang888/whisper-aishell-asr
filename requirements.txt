@@ -1,4 +1,16 @@
-torch>=2.0.0
+# Whisper Chinese ASR (AISHELL)
+# Dependencies
+#
+# IMPORTANT: Install PyTorch with CUDA support FIRST:
+#   CUDA 12.1: pip install torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu121
+#   CUDA 11.8: pip install torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu118
+#   CPU only:  pip install torch>=2.0.0 --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install remaining dependencies:
+#   pip install -r requirements.txt
+
+# torch>=2.0.0  # Uncomment and install with --index-url above
+
 transformers>=4.35.0
 datasets>=2.15.0
 evaluate>=0.4.0
