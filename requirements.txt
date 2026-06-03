@@ -6,6 +6,10 @@
 #   CUDA 11.8: pip install torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu118
 #   CPU only:  pip install torch>=2.0.0 --index-url https://download.pytorch.org/whl/cpu
 #
+# Tsinghua pip mirror (uncomment for China mainland users):
+# -i https://pypi.tuna.tsinghua.edu.cn/simple
+# --trusted-host pypi.tuna.tsinghua.edu.cn
+#
 # Then install remaining dependencies:
 #   pip install -r requirements.txt
 
